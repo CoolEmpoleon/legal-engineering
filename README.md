@@ -1,2 +1,2 @@
-# IT Audit Artifacts
-Repository to document my IT Audit artifacts.
+# On-Prem Infrastructure
+Repository to document my secure on-prem infrastructure.
